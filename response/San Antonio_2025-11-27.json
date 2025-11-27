@@ -1,0 +1,36 @@
+{
+  "city": "San Antonio",
+  "coordinates": {
+    "lat": 29.4241,
+    "lon": -98.4936
+  },
+  "weather": {
+    "temperature_c": 14.2,
+    "feels_like_c": 10.7,
+    "humidity_percent": 42,
+    "pressure_hpa": 1004,
+    "wind_speed_kph": 11.2,
+    "wind_direction_deg": 57,
+    "visibility_km": 10,
+    "uv_index": 4,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 100,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Overcast",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T07:08",
+      "sunset": "2025-11-27T17:35"
+    }
+  },
+  "hazard_prediction": {
+    "city": "San Antonio",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}

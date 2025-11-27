@@ -1,0 +1,36 @@
+{
+  "city": "Philadelphia",
+  "coordinates": {
+    "lat": 39.9526,
+    "lon": -75.1652
+  },
+  "weather": {
+    "temperature_c": 6.1,
+    "feels_like_c": 1,
+    "humidity_percent": 56,
+    "pressure_hpa": 1010,
+    "wind_speed_kph": 17.9,
+    "wind_direction_deg": 261,
+    "visibility_km": 10,
+    "uv_index": 2,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 17,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Clear sky",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T06:59",
+      "sunset": "2025-11-27T16:37"
+    }
+  },
+  "hazard_prediction": {
+    "city": "Philadelphia",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}

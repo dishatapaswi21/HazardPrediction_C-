@@ -1,0 +1,36 @@
+{
+  "city": "San Jose",
+  "coordinates": {
+    "lat": 37.3382,
+    "lon": -121.8863
+  },
+  "weather": {
+    "temperature_c": 4.7,
+    "feels_like_c": 2.9,
+    "humidity_percent": 100,
+    "pressure_hpa": 1017,
+    "wind_speed_kph": 3.5,
+    "wind_direction_deg": 204,
+    "visibility_km": 10,
+    "uv_index": 3,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 100,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Fog",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T06:59",
+      "sunset": "2025-11-27T16:50"
+    }
+  },
+  "hazard_prediction": {
+    "city": "San Jose",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}

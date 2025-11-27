@@ -1,0 +1,36 @@
+{
+  "city": "Houston",
+  "coordinates": {
+    "lat": 29.7604,
+    "lon": -95.3698
+  },
+  "weather": {
+    "temperature_c": 13.9,
+    "feels_like_c": 10.6,
+    "humidity_percent": 43,
+    "pressure_hpa": 1027,
+    "wind_speed_kph": 9.7,
+    "wind_direction_deg": 48,
+    "visibility_km": 10,
+    "uv_index": 3,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 8,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Clear sky",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T06:56",
+      "sunset": "2025-11-27T17:22"
+    }
+  },
+  "hazard_prediction": {
+    "city": "Houston",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "city": "Dallas",
+  "coordinates": {
+    "lat": 32.7767,
+    "lon": -96.797
+  },
+  "weather": {
+    "temperature_c": 11.4,
+    "feels_like_c": 8.4,
+    "humidity_percent": 54,
+    "pressure_hpa": 1014,
+    "wind_speed_kph": 8.2,
+    "wind_direction_deg": 61,
+    "visibility_km": 10,
+    "uv_index": 4,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 2,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Clear sky",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T07:08",
+      "sunset": "2025-11-27T17:21"
+    }
+  },
+  "hazard_prediction": {
+    "city": "Dallas",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}

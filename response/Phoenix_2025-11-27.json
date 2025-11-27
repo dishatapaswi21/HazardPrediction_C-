@@ -1,0 +1,36 @@
+{
+  "city": "Phoenix",
+  "coordinates": {
+    "lat": 33.4484,
+    "lon": -112.074
+  },
+  "weather": {
+    "temperature_c": 14.8,
+    "feels_like_c": 13.4,
+    "humidity_percent": 66,
+    "pressure_hpa": 980,
+    "wind_speed_kph": 6.5,
+    "wind_direction_deg": 109,
+    "visibility_km": 10,
+    "uv_index": 3,
+    "dew_point_c": 0,
+    "cloud_cover_percent": 100,
+    "precipitation_mm": 0,
+    "snowfall_cm": 0,
+    "condition": "Overcast",
+    "alerts": [],
+    "sun": {
+      "sunrise": "2025-11-27T07:11",
+      "sunset": "2025-11-27T17:20"
+    }
+  },
+  "hazard_prediction": {
+    "city": "Phoenix",
+    "fire_risk_percent": 5,
+    "flood_risk_percent": 5,
+    "storm_risk_percent": 5,
+    "heat_wave_risk_percent": 5,
+    "snow_risk_percent": 0,
+    "explanation": "Azure OpenAI not configured or failed. Returning mock data."
+  }
+}
